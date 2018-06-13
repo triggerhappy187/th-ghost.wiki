@@ -27,4 +27,4 @@ map_w3hmctid2 = 4
 Integrating
 ==========
 
-The easiest way to get started is by adding the W3HMC vJass library to your map. This library provides the API to execute commands on the hostbot and get the response.
+The easiest way to get started is by adding the [W3HMC vJass Library](https://www.hiveworkshop.com/pastebin/fd712615db8aad183aab656392b05a9616058/) to your map. This library provides the API to execute commands on the hostbot and get the response. The documentation is included in the header of the script.
