@@ -3,7 +3,7 @@ Information
 
 One of the main features of W3HMC is the ability to execute HTTP requests and return the response back to the map. The [WebRequest](https://www.hiveworkshop.com/pastebin/cc4d5bdff0f8bb37ba9871891fe21f2916057/) library provides the API to easily do this from JASS.
 
-Integration
+Integrating
 ==========
 
 Copy the [WebRequest](https://www.hiveworkshop.com/pastebin/cc4d5bdff0f8bb37ba9871891fe21f2916057/) library to your map and save it. The library documentation is included with the script. 
