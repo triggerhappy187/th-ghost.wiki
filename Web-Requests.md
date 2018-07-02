@@ -3,6 +3,8 @@ Information
 
 One of the main features of W3HMC is the ability to execute HTTP requests and return the response back to the map. The [WebRequest](https://www.hiveworkshop.com/pastebin/cc4d5bdff0f8bb37ba9871891fe21f2916057/) library provides the API to easily do this from JASS.
 
+**Demo:** [W3HMC.w3x](https://github.com/triggerhappy187/th-ghost/blob/master/maps/W3HMC.w3x)
+
 Integrating
 ==========
 
