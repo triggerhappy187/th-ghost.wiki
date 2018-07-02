@@ -3,6 +3,8 @@ Hostbot-Map Communication
 
 Warcraft III Hostbot-Map Communication (W3HMC) provides functionality allowing maps and hostbots to send and receive arbitrary data to and from each other.
 
+**Demo:** [W3HMC.w3x](https://github.com/triggerhappy187/th-ghost/blob/master/maps/W3HMC.w3x)
+
 Enabling
 ==========
 
